@@ -29,27 +29,6 @@ relationships, and translates the statistical findings into concrete business st
 
 ---
 
-## Project Structure
-
-```
-market-basket-analysis/
-├── README.md                          <- You are here
-├── requirements.txt                   <- Python dependencies
-├── data/
-│   └── orders_data_market_basket_analysis.csv
-├── notebooks/
-│   └── market_basket_analysis.ipynb   <- Full analysis, step by step
-├── src/
-│   ├── __init__.py
-│   ├── data_preprocessing.py          <- Loading, cleaning, transaction building
-│   ├── basket_analysis.py             <- One-hot encoding, Apriori, association rules
-│   └── visualization.py               <- Reusable plotting functions
-└── images/
-    └── *.png                          <- All generated charts (10 figures)
-```
-
----
-
 ## Dataset Description
 
 | Field | Description |
