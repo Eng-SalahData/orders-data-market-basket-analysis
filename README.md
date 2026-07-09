@@ -29,6 +29,19 @@ relationships, and translates the statistical findings into concrete business st
 
 ---
 
+## Repository Contents
+
+Market-Basket-Analysis-Python/ 
+
+├── README.md
+
+├── requirements.txt
+
+├── orders_data_market_basket_analysis.csv
+
+└── market_basket_analysis_orders.ipynb   <- Full analysis, step by step
+
+---
 ## Dataset Description
 
 | Field | Description |
